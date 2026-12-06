@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Marielle Tingson Sta. Juana</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Marielle<span>.</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div style="display: flex; gap: 0.6rem; align-items: center;">
+                <button class="theme-btn" id="themeToggle" onclick="toggleTheme()">🌙</button>
+                <button class="menu-btn" onclick="toggleMenu()">☰</button>
+            </div>
+    </nav>
+
+    <main class="container hero">
+        <div class="hero-text">
+            <h1>Hi, I’m <span class="highlight">Marielle Tingson Sta. Juana</span></h1>
+            <p class="subtitle">4th-Year BS in Information Technology Student</p>
+            <p class="description">I am passionate about web development, UI/UX design, and creating innovative digital
+                experiences.</p>
+        </div>
+        <div class="hero-image">
+            <div class="photo-frame">
+                <!-- Palitan mo ang src="profile.jpg" ng mismong filename ng picture mo -->
+                <img src="assets/profile.jpg" alt="Marielle Tingson Sta. Juana"
+                    onerror="this.style.display='none'; document.getElementById('placeholder').style.display='flex';">
+                <div id="placeholder" class="photo-placeholder">
+                    <span>Your Photo Here</span>
+                    <small>(Save as profile.jpg)</small>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Marielle Tingson Sta. Juana. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
